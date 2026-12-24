@@ -1,22 +1,15 @@
 
-<div align="center">
+# Hey, I'm Mario Henrique!
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=180&section=header&text=Mario%20Henrique&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Software+Development;Data+%26+Business+Intelligence;Building+solutions+through+code)](https://git.io/typing-svg)
-
-</div>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=2000&color=58A6FF&width=650&lines=Full+Stack+Developer;Software+%26+Data+Solutions;Always+learning%2C+always+building.)](https://git.io/typing-svg)
 
 ## Sobre mim
 
-Sou desenvolvedor **Full Stack**, com foco no desenvolvimento
-de sistemas corporativos, integração de dados e automação
-de processos.
+Sou desenvolvedor **Full Stack**, com foco no desenvolvimento de sistemas corporativos, integração de dados e automação de processos.
 
-Busco transformar necessidades reais em soluções tecnológicas
-eficientes, escaláveis e intuitivas.
+Busco transformar necessidades reais em soluções tecnológicas eficientes, escaláveis e intuitivas.
 
-- Desenvolvimento de aplicações web e sistemas internos.
+- Desenvolvimento de aplicações web e sistemas corporativos.
 - Desenvolvimento e integração de APIs REST.
 - Modelagem e gerenciamento de bancos de dados.
 - Automação de processos e rotinas operacionais.
@@ -73,22 +66,24 @@ eficientes, escaláveis e intuitivas.
 
 ## Projetos em destaque
 
+<div align="center">
+
 [![GerenciadorSeguroSenhas](https://github-readme-stats.vercel.app/api/pin/?username=marioriquee&repo=GerenciadorSeguroSenhas&theme=github_dark&hide_border=true)](https://github.com/marioriquee/GerenciadorSeguroSenhas)
 
 [![GerenciadorSeguroSenhasDesktop](https://github-readme-stats.vercel.app/api/pin/?username=marioriquee&repo=GerenciadorSeguroSenhasDesktop&theme=github_dark&hide_border=true)](https://github.com/marioriquee/GerenciadorSeguroSenhasDesktop)
 
+</div>
+
 ---
 
-## Contato
+## Connect with me
 
-[![GitHub](https://img.shields.io/badge/GitHub-21262D?style=for-the-badge&logo=github)](https://github.com/marioriquee)
+[![GitHub](https://img.shields.io/badge/GitHub-21262D?style=flat-square&logo=github)](https://github.com/marioriquee)
+
+---
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=marioriquee&color=2563eb&style=flat-square&label=Profile+Views)
-
-*Transforming ideas into solutions through code.*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2563eb&height=100&section=footer"/>
+*Always learning, always building.*
 
 </div>
