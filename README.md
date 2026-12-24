@@ -1,60 +1,87 @@
 
-# Hey, I'm Mario Henrique!
+<div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=2000&color=58A6FF&width=650&lines=Full+Stack+Developer;Software+%26+Data+Solutions;Always+learning%2C+always+building.)](https://git.io/typing-svg)
+# M A R I O &nbsp; H E N R I Q U E
 
-## Sobre mim
+### 「 Full Stack Developer 」
 
-Sou desenvolvedor **Full Stack**, com foco no desenvolvimento de sistemas corporativos, integração de dados e automação de processos.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Development;Data+%26+Business+Intelligence;Automation+%26+System+Integration;Always+learning%2C+always+building.)](https://git.io/typing-svg)
 
-Busco transformar necessidades reais em soluções tecnológicas eficientes, escaláveis e intuitivas.
+![GitHub followers](https://img.shields.io/github/followers/marioriquee?style=for-the-badge&logo=github&color=2563eb&labelColor=161b22)
+![Profile Views](https://komarev.com/ghpvc/?username=marioriquee&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS)
 
-- Desenvolvimento de aplicações web e sistemas corporativos.
-- Desenvolvimento e integração de APIs REST.
-- Modelagem e gerenciamento de bancos de dados.
-- Automação de processos e rotinas operacionais.
-- Desenvolvimento de dashboards e Business Intelligence.
-- Aprendizado contínuo em arquitetura e engenharia de software.
+</div>
 
 ---
 
-## Tech Stack
+## 💻 About me
 
-### Frontend & Backend
+Sou desenvolvedor **Full Stack**, com foco na criação de sistemas corporativos, integração de dados e automação de processos.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-21262D?style=flat-square&logo=javascript)
-![React](https://img.shields.io/badge/React-21262D?style=flat-square&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-21262D?style=flat-square&logo=nodedotjs)
-![HTML5](https://img.shields.io/badge/HTML5-21262D?style=flat-square&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-21262D?style=flat-square&logo=css)
-![Python](https://img.shields.io/badge/Python-21262D?style=flat-square&logo=python)
+Minha motivação é transformar problemas reais em soluções tecnológicas eficientes, funcionais e intuitivas.
 
-### Database & Business Intelligence
-
-![SQL Server](https://img.shields.io/badge/SQL%20Server-21262D?style=flat-square&logo=microsoftsqlserver)
-![SQL](https://img.shields.io/badge/SQL-21262D?style=flat-square&logo=databricks)
-![Power BI](https://img.shields.io/badge/Power%20BI-21262D?style=flat-square&logo=powerbi&logoColor=F2C811)
-![DAX](https://img.shields.io/badge/DAX-21262D?style=flat-square&logoColor=white)
-
-### Tools & Infrastructure
-
-![Git](https://img.shields.io/badge/Git-21262D?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-21262D?style=flat-square&logo=github)
-![VS Code](https://img.shields.io/badge/VS%20Code-21262D?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
-![Nginx](https://img.shields.io/badge/Nginx-21262D?style=flat-square&logo=nginx)
-![PM2](https://img.shields.io/badge/PM2-21262D?style=flat-square&logo=pm2)
+```javascript
+const mario = {
+    role: "Full Stack Developer",
+    country: "Brazil",
+    languages: ["JavaScript", "Python", "SQL"],
+    focus: [
+        "Web Development",
+        "Database Management",
+        "Business Intelligence",
+        "Process Automation"
+    ],
+    currentlyLearning: "Software Architecture",
+    passion: "Building solutions through code"
+};
+```
 
 ---
 
-## GitHub Stats
+## ⚡ Technologies & Tools
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=marioriquee&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
+### Frontend
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marioriquee&layout=compact&theme=github_dark&hide_border=true"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark"/>
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python&theme=dark"/>
+
+### Database & Business Intelligence
+
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-21262D?style=for-the-badge)
+
+### Tools & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,nginx,npm,windows&theme=dark"/>
 
 </div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=marioriquee&show_icons=true&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&bg_color=0d1117&include_all_commits=true"/>
+
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marioriquee&layout=compact&hide_border=true&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117"/>
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=marioriquee&theme=github-dark-blue&hide_border=true&background=0D1117"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
 
 <div align="center">
 
@@ -64,7 +91,7 @@ Busco transformar necessidades reais em soluções tecnológicas eficientes, esc
 
 ---
 
-## Projetos em destaque
+## 🚀 Featured Projects
 
 <div align="center">
 
@@ -76,14 +103,20 @@ Busco transformar necessidades reais em soluções tecnológicas eficientes, esc
 
 ---
 
-## Connect with me
+## 🌐 Connect with me
 
-[![GitHub](https://img.shields.io/badge/GitHub-21262D?style=flat-square&logo=github)](https://github.com/marioriquee)
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marioriquee)
+
+</div>
 
 ---
 
 <div align="center">
 
-*Always learning, always building.*
+### BUILD. LEARN. EVOLVE.
+
+`while (alive) { keepLearning(); }`
 
 </div>
