@@ -1,0 +1,39 @@
+name: Atualizar estatísticas do perfil
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 9 * * *'
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - '.github/workflows/stats.yml'
+      - 'scripts/generate_stats.py'
+      - 'scripts/publish.sh'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets-writer
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Gerar estatísticas
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/generate_stats.py --username "${GITHUB_REPOSITORY_OWNER}"
+
+      - name: Publicar SVGs
+        run: |
+          bash scripts/publish.sh "chore: atualizar estatísticas" assets/stats-*.svg assets/languages-*.svg

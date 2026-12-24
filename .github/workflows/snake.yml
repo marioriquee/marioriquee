@@ -1,0 +1,53 @@
+name: Atualizar animação Snake
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 9 * * *'
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - '.github/workflows/snake.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets-writer
+  cancel-in-progress: false
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Gerar animação para os dois temas
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-light.svg?palette=github-light&color_snake=#2563eb
+            assets/snake-dark.svg?palette=github-dark&color_snake=#79b8ff
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Validar arquivos gerados
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+          for p in (Path('assets/snake-light.svg'), Path('assets/snake-dark.svg')):
+              root = ET.parse(p).getroot()
+              assert root.tag == '{http://www.w3.org/2000/svg}svg'
+              assert 'Aguardando a primeira execução' not in p.read_text(), p
+          PY
+
+      - name: Publicar SVGs
+        run: |
+          bash scripts/publish.sh "chore: atualizar animação Snake" assets/snake-light.svg assets/snake-dark.svg
